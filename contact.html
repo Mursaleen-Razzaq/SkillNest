@@ -272,7 +272,7 @@
     </style>
 
 <link rel="stylesheet" href="css/sidebar.css">
-    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
 </head>
 
 <body>
@@ -708,11 +708,12 @@
                         <h3>Does the contact form store my message?</h3>
 
                         <p>
-                            No. This version prepares an email using
-                            your device's email application. It does
-                            not send or store messages on a SkillNest
-                            server.
-                        </p>
+    No. The contact form prepares an email using
+    your device's email application. SkillNest
+    does not directly submit or store the message
+    on its server. You can review the email before
+    choosing to send it from your email account.
+</p>
 
                     </div>
 
@@ -764,7 +765,7 @@
         const contactForm = document.getElementById("contactForm");
         const formMessage = document.getElementById("formMessage");
 
-        // Replace this with your real contact email before publishing.
+        // SkillNest support email address.
         const contactEmailAddress = "skillnest.tools.help@gmail.com";
 
         contactForm.addEventListener("submit", function(event) {
